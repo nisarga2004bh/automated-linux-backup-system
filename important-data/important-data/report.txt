@@ -1,6 +1,0 @@
-Monthly Report
---------------
-Project: Linux Backup System
-Operating System: Amazon Linux
-Platform: AWS EC2
-Status: Completed
