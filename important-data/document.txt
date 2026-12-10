@@ -1,0 +1,5 @@
+Linux Backup Project
+
+This document contains important project information.
+Backup files are stored in the backups directory.
+Recovery files are stored in the restore directory.
